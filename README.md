@@ -1,5 +1,7 @@
 # Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25430628.svg)](https://doi.org/10.5281/zenodo.25430628)
+
 Code, processed data and results. Author: Jobin Varghese (Villa College). Manuscript submitted to *Energy for Sustainable Development*.
 
 The study compares per-island exponential smoothing (ETS) and SARIMA with a global LightGBM model that also uses tourism and weather data. It uses monthly electricity production of 32 Maldivian island grids from the Statistical Yearbook of Maldives. Forecasts are made at every month-end from December 2022 to November 2025 for 1, 3, 6 and 12 months ahead, and every model is re-estimated at each forecast date. The paper also covers island growth against tourist beds, the 2020 border closure as a natural experiment, a cross-section of about 170 islands, conformal forecast ranges, and an outlook for 2026.
