@@ -1,0 +1,342 @@
+{
+ "step": {
+  "rule": "output change minus fuel change > 10 points, Mar-Dec 2023 vs same months 2022 (medians)",
+  "islands": [
+   "aa.mathiveri",
+   "adh.dhihdhoo",
+   "adh.mandhoo",
+   "v.rakeedhoo",
+   "v.thinadhoo"
+  ],
+  "n": 5,
+  "n_grids": 31,
+  "median_gap_pts": 2.0753953315471474,
+  "top": [
+   {
+    "island": "adh.mandhoo",
+    "group": "Outer_island",
+    "months": 9,
+    "output_pct": 78.0,
+    "fuel_pct": 5.0,
+    "gap_pts": 73.0
+   },
+   {
+    "island": "adh.dhihdhoo",
+    "group": "Outer_island",
+    "months": 9,
+    "output_pct": 31.6,
+    "fuel_pct": 17.2,
+    "gap_pts": 14.5
+   },
+   {
+    "island": "aa.mathiveri",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 24.8,
+    "fuel_pct": 13.2,
+    "gap_pts": 11.6
+   },
+   {
+    "island": "v.rakeedhoo",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 29.9,
+    "fuel_pct": 19.0,
+    "gap_pts": 10.9
+   },
+   {
+    "island": "v.thinadhoo",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 39.3,
+    "fuel_pct": 28.8,
+    "gap_pts": 10.5
+   },
+   {
+    "island": "adh.dhangethi",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 14.5,
+    "fuel_pct": 4.5,
+    "gap_pts": 10.0
+   },
+   {
+    "island": "v.keyodhoo",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 21.8,
+    "fuel_pct": 15.1,
+    "gap_pts": 6.7
+   },
+   {
+    "island": "k.gulhi",
+    "group": "Outer_island",
+    "months": 10,
+    "output_pct": 13.8,
+    "fuel_pct": 9.2,
+    "gap_pts": 4.6
+   }
+  ]
+ },
+ "growth": {
+  "output 2019-2025 (as in paper); all outer": {
+   "outer_median": 11.283690889565213,
+   "greater_male": 8.506800834048533,
+   "n_outer": 30,
+   "n_faster": 26,
+   "p": 8.195638656616211e-08
+  },
+  "output 2019-2025 (as in paper); outer, step/solar islands out": {
+   "outer_median": 10.34881042896425,
+   "greater_male": 8.506800834048533,
+   "n_outer": 21,
+   "n_faster": 18,
+   "p": 9.059906005859375e-06
+  },
+  "output 2019-2022 (before note); all outer": {
+   "outer_median": 10.36149736249059,
+   "greater_male": 6.271951152699118,
+   "n_outer": 29,
+   "n_faster": 23,
+   "p": 2.668052911758423e-05
+  },
+  "output 2019-2022 (before note); outer, step/solar islands out": {
+   "outer_median": 9.359148939420514,
+   "greater_male": 6.271951152699118,
+   "n_outer": 21,
+   "n_faster": 16,
+   "p": 0.0002551078796386719
+  },
+  "fuel 2019-2025; all outer": {
+   "outer_median": 9.955956724081418,
+   "greater_male": 7.78661928398674,
+   "n_outer": 30,
+   "n_faster": 27,
+   "p": 2.210959792137146e-06
+  },
+  "fuel 2019-2025; outer, step/solar islands out": {
+   "outer_median": 9.930351945966054,
+   "greater_male": 7.78661928398674,
+   "n_outer": 21,
+   "n_faster": 19,
+   "p": 1.5735626220703125e-05
+  },
+  "fuel 2019-2022; all outer": {
+   "outer_median": 8.64968298353952,
+   "greater_male": 4.693587646621178,
+   "n_outer": 29,
+   "n_faster": 27,
+   "p": 3.855675458908081e-07
+  },
+  "fuel 2019-2022; outer, step/solar islands out": {
+   "outer_median": 8.64968298353952,
+   "greater_male": 4.693587646621178,
+   "n_outer": 21,
+   "n_faster": 20,
+   "p": 1.430511474609375e-06
+  }
+ },
+ "forecast": {
+  "all test forecasts (as in paper)": {
+   "1": {
+    "ETS": 6.097774733505247,
+    "SARIMA": 6.258547102849696,
+    "Avg": 6.029243521244136,
+    "LGB_full": 7.596734137765444,
+    "lgb_minus_avg": 0.014883934462905066,
+    "p": 0.003002672913871579,
+    "origins": 36,
+    "avg_better_share": 0.6944444444444444,
+    "n": 1143
+   },
+   "3": {
+    "ETS": 7.4346800785738045,
+    "SARIMA": 7.329956035884334,
+    "Avg": 7.044514825785,
+    "LGB_full": 9.57237872748825,
+    "lgb_minus_avg": 0.02639197177755647,
+    "p": 0.00012062163375223547,
+    "origins": 34,
+    "avg_better_share": 0.7941176470588235,
+    "n": 1079
+   },
+   "6": {
+    "ETS": 8.773843172981099,
+    "SARIMA": 8.611480180887881,
+    "Avg": 8.209192619363513,
+    "LGB_full": 11.286549224762087,
+    "lgb_minus_avg": 0.03201830322581798,
+    "p": 0.0003164327529429194,
+    "origins": 31,
+    "avg_better_share": 0.7419354838709677,
+    "n": 984
+   },
+   "12": {
+    "ETS": 10.555306262032678,
+    "SARIMA": 9.752417343603925,
+    "Avg": 9.626497167390639,
+    "LGB_full": 10.860533433346781,
+    "lgb_minus_avg": 0.012679151521239447,
+    "p": 9.678580903262245e-07,
+    "origins": 25,
+    "avg_better_share": 0.72,
+    "n": 795
+   }
+  },
+  "step/solar islands out": {
+   "1": {
+    "ETS": 5.376227661625241,
+    "SARIMA": 5.496333102305969,
+    "Avg": 5.311673657224351,
+    "LGB_full": 6.788190555860922,
+    "lgb_minus_avg": 0.013837783239701792,
+    "p": 0.0027327810528132526,
+    "origins": 36,
+    "avg_better_share": 0.6944444444444444,
+    "n": 823
+   },
+   "3": {
+    "ETS": 6.223549559813949,
+    "SARIMA": 5.982393756937631,
+    "Avg": 5.828929661941504,
+    "LGB_full": 8.260580237742525,
+    "lgb_minus_avg": 0.02490930791964713,
+    "p": 6.5550511564098636e-06,
+    "origins": 34,
+    "avg_better_share": 0.7941176470588235,
+    "n": 777
+   },
+   "6": {
+    "ETS": 7.478084749238844,
+    "SARIMA": 7.110231347014625,
+    "Avg": 6.854104491610096,
+    "LGB_full": 9.41396955788754,
+    "lgb_minus_avg": 0.02711684734947223,
+    "p": 0.0009608857429756524,
+    "origins": 31,
+    "avg_better_share": 0.8064516129032258,
+    "n": 709
+   },
+   "12": {
+    "ETS": 9.110941737510824,
+    "SARIMA": 8.075003908732137,
+    "Avg": 8.07874527264744,
+    "LGB_full": 9.379380432985947,
+    "lgb_minus_avg": 0.013209075328812513,
+    "p": 0.0001835046942028217,
+    "origins": 25,
+    "avg_better_share": 0.64,
+    "n": 572
+   }
+  },
+  "origins from Jan 2024 (no forecast crosses the break)": {
+   "1": {
+    "ETS": 6.486997875119809,
+    "SARIMA": 6.613780849581601,
+    "Avg": 6.4280496232803275,
+    "LGB_full": 8.041263606019944,
+    "lgb_minus_avg": 0.014429533133842367,
+    "p": 0.016859161113457168,
+    "origins": 23,
+    "avg_better_share": 0.6521739130434783,
+    "n": 732
+   },
+   "3": {
+    "ETS": 7.389840620709849,
+    "SARIMA": 7.402598388576994,
+    "Avg": 7.049805912591595,
+    "LGB_full": 9.255728768462761,
+    "lgb_minus_avg": 0.020795277001253217,
+    "p": 7.916528588261784e-05,
+    "origins": 21,
+    "avg_better_share": 0.7619047619047619,
+    "n": 670
+   },
+   "6": {
+    "ETS": 8.524165505387232,
+    "SARIMA": 8.540396258318934,
+    "Avg": 8.088255928176434,
+    "LGB_full": 10.861092721324834,
+    "lgb_minus_avg": 0.024579964975334143,
+    "p": 2.053459527240847e-05,
+    "origins": 18,
+    "avg_better_share": 0.6666666666666666,
+    "n": 574
+   },
+   "12": {
+    "ETS": 8.776953574360792,
+    "SARIMA": 9.099429845590205,
+    "Avg": 8.435389717188471,
+    "LGB_full": 9.6890310434752,
+    "lgb_minus_avg": 0.011554581137477045,
+    "p": 2.6179311004362285e-08,
+    "origins": 12,
+    "avg_better_share": 0.75,
+    "n": 383
+   }
+  },
+  "both": {
+   "1": {
+    "ETS": 5.794813525378582,
+    "SARIMA": 5.9344208583091635,
+    "Avg": 5.777843811574549,
+    "LGB_full": 7.095394794503978,
+    "lgb_minus_avg": 0.011851264582408358,
+    "p": 0.030665953828637835,
+    "origins": 23,
+    "avg_better_share": 0.6086956521739131,
+    "n": 526
+   },
+   "3": {
+    "ETS": 6.024659887110257,
+    "SARIMA": 5.976283643155474,
+    "Avg": 5.7709693588497535,
+    "LGB_full": 7.860283561659922,
+    "lgb_minus_avg": 0.019780843119060792,
+    "p": 2.58477172460045e-05,
+    "origins": 21,
+    "avg_better_share": 0.7619047619047619,
+    "n": 481
+   },
+   "6": {
+    "ETS": 7.11765849167905,
+    "SARIMA": 6.863625041545644,
+    "Avg": 6.665103952092176,
+    "LGB_full": 8.701770582986082,
+    "lgb_minus_avg": 0.019390717966708614,
+    "p": 0.00015017957888684757,
+    "origins": 18,
+    "avg_better_share": 0.7777777777777778,
+    "n": 412
+   },
+   "12": {
+    "ETS": 6.706407560994992,
+    "SARIMA": 7.061811414514046,
+    "Avg": 6.4562772113371265,
+    "LGB_full": 7.465526157765443,
+    "lgb_minus_avg": 0.008475908571869055,
+    "p": 0.00039910312444028527,
+    "origins": 12,
+    "avg_better_share": 0.5833333333333334,
+    "n": 275
+   }
+  }
+ },
+ "excluded": [
+  "aa.mathiveri",
+  "aa.thoddoo",
+  "adh.dhihdhoo",
+  "adh.mandhoo",
+  "adh.omadhoo",
+  "v.fulidhoo",
+  "v.keyodhoo",
+  "v.rakeedhoo",
+  "v.thinadhoo"
+ ],
+ "bias_2023_step_islands": {
+  "ETS": -7.028265847540961,
+  "SARIMA": -12.153987009404112,
+  "Avg": -9.843541064083867,
+  "LGB_full": -15.16520179703696
+ }
+}

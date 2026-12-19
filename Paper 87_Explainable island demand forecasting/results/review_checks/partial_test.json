@@ -1,0 +1,460 @@
+{
+ "E_placebo": {
+  "2019v2018": {
+   "n": 30,
+   "rho": 0.133,
+   "p": 0.4827,
+   "slope": -0.087,
+   "slope_p": 0.7764,
+   "hi": 24.6,
+   "lo": 22.1
+  },
+  "2020v2019": {
+   "n": 30,
+   "rho": -0.476,
+   "p": 0.0079,
+   "slope": -0.745,
+   "slope_p": 0.0262,
+   "hi": 0.5,
+   "lo": 10.9
+  },
+  "2021v2020": {
+   "n": 30,
+   "rho": 0.592,
+   "p": 0.0006,
+   "slope": 0.818,
+   "slope_p": 0.0001,
+   "hi": 17.6,
+   "lo": 8.8
+  },
+  "2022v2021": {
+   "n": 30,
+   "rho": 0.403,
+   "p": 0.0273,
+   "slope": 0.216,
+   "slope_p": 0.548,
+   "hi": 11.1,
+   "lo": 3.3
+  },
+  "2023v2022": {
+   "n": 30,
+   "rho": 0.322,
+   "p": 0.0828,
+   "slope": 0.282,
+   "slope_p": 0.0983,
+   "hi": 16.5,
+   "lo": 15.5
+  },
+  "2024v2023": {
+   "n": 30,
+   "rho": 0.348,
+   "p": 0.0597,
+   "slope": 0.298,
+   "slope_p": 0.0151,
+   "hi": 16.8,
+   "lo": 14.7
+  },
+  "2025v2024": {
+   "n": 30,
+   "rho": 0.46,
+   "p": 0.0105,
+   "slope": 0.463,
+   "slope_p": 0.1318,
+   "hi": 10.0,
+   "lo": 3.6
+  }
+ },
+ "E_diff_in_trend": {
+  "slope": -0.6581661219767341,
+  "p": 0.25777323079392933,
+  "rho": -0.43715239154616237,
+  "rho_p": 0.015709432139711165,
+  "mw_two": 0.014396852751179462
+ },
+ "E_janfeb2020_pre": {
+  "rho": 0.217797552836485,
+  "p": 0.24760667595245628,
+  "hi": 23.222231599833343,
+  "lo": 19.01722135737529
+ },
+ "F_cluster_island": {
+  "t2m": [
+   0.1384,
+   0.0114,
+   0.0
+  ],
+  "la_anom": [
+   -0.0164,
+   0.0086,
+   0.0567
+  ],
+  "covid": [
+   -0.0632,
+   0.0224,
+   0.0047
+  ]
+ },
+ "F_cluster_month": {
+  "t2m": [
+   0.1384,
+   0.0164,
+   0.0
+  ],
+  "la_anom": [
+   -0.0164,
+   0.0053,
+   0.0022
+  ],
+  "covid": [
+   -0.0632,
+   0.0137,
+   0.0
+  ]
+ },
+ "F_twoway": {
+  "t2m": [
+   0.1384,
+   0.0186,
+   0.0
+  ],
+  "la_anom": [
+   -0.0164,
+   0.0094,
+   0.0827
+  ],
+  "covid": [
+   -0.0632,
+   0.0246,
+   0.0101
+  ]
+ },
+ "F_yearFE_cluster_month": {
+  "t2m": [
+   0.1218,
+   0.0217,
+   0.0
+  ],
+  "la_anom": [
+   -0.0148,
+   0.0055,
+   0.0072
+  ],
+  "covid": [
+   -0.0977,
+   0.0153,
+   0.0
+  ]
+ },
+ "F_lead_placebo": [
+  0.01726034688244973,
+  0.33926537702215975
+ ],
+ "F_t2m_between_atoll_corr": 0.9859416169088736,
+ "G_flagged_months_in_2019_2025": [
+  [
+   "aa.maalhos",
+   2019,
+   2
+  ],
+  [
+   "adh.dhigurah",
+   2019,
+   3
+  ],
+  [
+   "adh.dhigurah",
+   2019,
+   12
+  ],
+  [
+   "adh.kunburudhoo",
+   2025,
+   9
+  ]
+ ],
+ "G_growth": {
+  "agg_outer": 12.605026149285447,
+  "median_18_25": 11.672490513406508,
+  "gm_18_25": 8.710533745992288,
+  "missing": [
+   "adh.dhigurah"
+  ]
+ },
+ "G_cs_dup_census": [],
+ "G_cs_dup_beds": [],
+ "G_fuzzy": [
+  [
+   "b.dharavandhoo",
+   "b.dharavandhoo",
+   "b.daravandhoo"
+  ],
+  [
+   "dh.bandhidhoo",
+   "dh.bandidhoo",
+   "dh.bandidhoo"
+  ],
+  [
+   "dh.hulhudheli",
+   "dh.hulhudheli",
+   "dh.hulhudeli"
+  ],
+  [
+   "dh.ribudhoo",
+   "dh.rinbudhoo",
+   "dh.rinbudhoo"
+  ],
+  [
+   "f.bilehdhoo",
+   "f.bileiydhoo",
+   "f.biledhhdhoo"
+  ],
+  [
+   "f.dharaboodhoo",
+   "f.dharanboodhoo",
+   "f.dharanboodhoo"
+  ],
+  [
+   "ga.dhevvadhoo",
+   "ga.dhevvadhoo",
+   "ga.devvadhoo"
+  ],
+  [
+   "ga.kanduhulhudhoo",
+   "ga.kanduhulhudhoo",
+   "ga.kandhuhulhudhoo"
+  ],
+  [
+   "ga.kondey",
+   "ga.kondey",
+   "ga.kodey"
+  ],
+  [
+   "ga.vilingili",
+   "ga.vilingili",
+   "ga.viligili"
+  ],
+  [
+   "gdh.faresmathoda",
+   "gdh.faresmaathodaa",
+   "gdh.faresmaathoda"
+  ],
+  [
+   "gdh.fiyoreee",
+   NaN,
+   NaN
+  ],
+  [
+   "gdh.gaddhoo",
+   "gdh.gadhdhoo",
+   "gdh.gadhdhoo"
+  ],
+  [
+   "gdh.hoadehdhoo",
+   "gdh.hoandehdhoo",
+   "gdh.hoadhedhdhoo"
+  ],
+  [
+   "gdh.madaveli",
+   "gdh.madeveli",
+   "gdh.madaveli"
+  ],
+  [
+   "gdh.nadella",
+   NaN,
+   NaN
+  ],
+  [
+   "ha.kela",
+   "ha.kelaa",
+   NaN
+  ],
+  [
+   "ha.molhadhoo",
+   "ha.mulhadhoo",
+   NaN
+  ],
+  [
+   "ha.thuraakunu",
+   "ha.thurakunu",
+   NaN
+  ],
+  [
+   "ha.uligam",
+   "ha.uligamu",
+   NaN
+  ],
+  [
+   "ha.utheem",
+   "ha.utheemu",
+   NaN
+  ],
+  [
+   "hdh.kulhudhufushi",
+   "hdh.kulhudhuffushi",
+   "hdh.kulhudhuffushi"
+  ],
+  [
+   "hdh.kurinbi",
+   NaN,
+   "hdh.kurnibi"
+  ],
+  [
+   "hdh.naavaidhoo",
+   NaN,
+   "hdh.maavaidhoo"
+  ],
+  [
+   "hdh.nolhivaram",
+   "hdh.nolhivaramu",
+   "hdh.nolhivaramu"
+  ],
+  [
+   "hdh.nolhivaramfaru",
+   "hdh.nolhivaranfaru",
+   "hdh.nolhivaranfaru"
+  ],
+  [
+   "k.gaafaru",
+   "k.gaafuru",
+   "k.gaafaru"
+  ],
+  [
+   "l.dhabidhoo",
+   "l.dhanbidhoo",
+   "l.dhanbidhoo"
+  ],
+  [
+   "l.ganmathimaradhoo",
+   NaN,
+   NaN
+  ],
+  [
+   "l.isdhoo",
+   "l.isdhoo",
+   "l.ishdhoo"
+  ],
+  [
+   "m.dhiggar",
+   "m.dhiggaru",
+   "m.dhiggaru"
+  ],
+  [
+   "m.maduvvaree",
+   "m.maduvvari",
+   "m.maduvvari"
+  ],
+  [
+   "m.mulak",
+   NaN,
+   NaN
+  ],
+  [
+   "m.naalafushi",
+   "m.naalaafushi",
+   "m.naalaafushi"
+  ],
+  [
+   "n.fohdhoo",
+   "n.fodhdhoo",
+   "n.fodhdhoo"
+  ],
+  [
+   "n.henbadhoo",
+   "n.hebadhoo",
+   "n.henbadhoo"
+  ],
+  [
+   "n.kendhikulhudhoo",
+   "n.kedhikolhudhoo",
+   "n.kendhikulhudhoo"
+  ],
+  [
+   "r.angolhitheemu",
+   "r.agolhitheemu",
+   "r.angolhitheemu"
+  ],
+  [
+   "r.inguraidhoo",
+   "r.iguraidhoo",
+   "r.inguraidhoo"
+  ],
+  [
+   "r.ungoofaaru",
+   "r.ungufaaru",
+   "r.ungoofaaru"
+  ],
+  [
+   "s.hulhumeedhoo",
+   "s.hulhudhoo",
+   "s.hulhudhoo"
+  ],
+  [
+   "sh.bilehfahi",
+   "sh.bilehffahi",
+   "sh.billeffahi"
+  ],
+  [
+   "sh.kanditheem",
+   "sh.kanditheemu",
+   "sh.kanditheemu"
+  ],
+  [
+   "sh.komandoo",
+   "sh.komandoo",
+   "sh.komandhoo"
+  ],
+  [
+   "sh.maaungoodhoo",
+   "sh.maaugoodhoo",
+   "sh.maaungoodhoo"
+  ],
+  [
+   "sh.noomara",
+   "sh.noomaraa",
+   "sh.noomaraa"
+  ],
+  [
+   "th.gaadhifushi",
+   "th.gaadhiffushi",
+   "th.gaadhiffushi"
+  ]
+ ],
+ "G_cs": {
+  "base": [
+   0.1488,
+   0.0,
+   174
+  ],
+  "exact_only": [
+   0.1412,
+   0.0,
+   133
+  ],
+  "atoll_FE_cluster": [
+   0.1031,
+   0.0,
+   174
+  ]
+ },
+ "G_2026_beds_vs_stat_growth": [
+  0.479302006131774,
+  0.007364169327670717
+ ],
+ "G_annual_total_backtest": {
+  "2023": {
+   "total_err_pct": -6.3,
+   "island_mape": 9.66,
+   "actual_growth": 15.85
+  },
+  "2024": {
+   "total_err_pct": -5.88,
+   "island_mape": 7.05,
+   "actual_growth": 18.61
+  },
+  "2025": {
+   "total_err_pct": 1.6,
+   "island_mape": 3.49,
+   "actual_growth": 10.05
+  }
+ }
+}

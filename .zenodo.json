@@ -1,0 +1,16 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids",
+  "description": "Code, processed data and results for the article \"Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids\" (manuscript submitted to Energy for Sustainable Development).",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["electricity demand forecasting", "small island grids", "Maldives", "exponential smoothing", "SARIMA", "LightGBM", "rolling-origin evaluation"],
+  "language": "eng"
+}

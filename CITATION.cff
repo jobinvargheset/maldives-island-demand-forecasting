@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/maldives-island-demand-forecasting"
+keywords:
+  - "electricity demand forecasting"
+  - "small island grids"
+  - "Maldives"
+preferred-citation:
+  type: article
+  title: "Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: submitted
