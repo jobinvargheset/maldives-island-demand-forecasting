@@ -1,7 +1,8 @@
 {
+  "version": "1.1.0",
   "upload_type": "software",
-  "title": "Code for: Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids",
-  "description": "Code, processed data and results for the article \"Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test on 32 Maldivian grids\" (manuscript submitted to Energy for Sustainable Development).",
+  "title": "Code for: Simple statistical forecasts versus gradient boosting for monthly electricity demand on small island grids: a rolling-origin test in the Maldives",
+  "description": "Code, processed data and results, for a study of monthly electricity demand forecasting on Maldivian island grids. Version 1.1.0 replaces the accuracy tests: every main Diebold-Mariano test now uses one variance estimator with Bartlett weights. No model was refitted.",
   "creators": [
     {
       "name": "Varghese, Jobin",
