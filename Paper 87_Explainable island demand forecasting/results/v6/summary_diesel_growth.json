@@ -1,0 +1,100 @@
+{
+ "kwh 2019-2025, at least 11 months": {
+  "n": 29,
+  "median": 10.610116569066697,
+  "greater_male": 8.506800834048533,
+  "faster": 24,
+  "p": 3.7886202335357666e-06,
+  "lowest": {
+   "v.rakeedhoo": 6.09,
+   "adh.mahibadhoo": 7.75,
+   "aa.rasdhoo": 7.85
+  },
+  "missing": [
+   "adh.dhigurah"
+  ]
+ },
+ "kwh 2019-2022, at least 11 months": {
+  "n": 28,
+  "median": 9.690411571060796,
+  "greater_male": 6.271951152699118,
+  "faster": 22,
+  "p": 2.7649104595184326e-05,
+  "lowest": {
+   "adh.mandhoo": 2.97,
+   "adh.hangnameedhoo": 4.82,
+   "k.thulusdhoo": 5.44
+  },
+  "missing": [
+   "adh.dhigurah",
+   "adh.omadhoo"
+  ]
+ },
+ "litres 2019-2025, at least 11 months": {
+  "n": 29,
+  "median": 9.930351945966054,
+  "greater_male": 7.78661928398674,
+  "faster": 23,
+  "p": 0.00010859034955501556,
+  "lowest": {
+   "v.rakeedhoo": 5.13,
+   "adh.mandhoo": 5.23,
+   "aa.maalhos": 6.69
+  },
+  "missing": [
+   "adh.dhigurah"
+  ]
+ },
+ "kwh 2019-2025, at least 12 months": {
+  "n": 27,
+  "median": 11.036682909623963,
+  "greater_male": 8.506800834048533,
+  "faster": 22,
+  "p": 7.964670658111572e-06,
+  "lowest": {
+   "v.rakeedhoo": 6.09,
+   "adh.mahibadhoo": 7.75,
+   "aa.rasdhoo": 7.85
+  },
+  "missing": [
+   "aa.maalhos",
+   "adh.dhigurah",
+   "adh.kunburudhoo"
+  ]
+ },
+ "kwh 2019-2022, at least 12 months": {
+  "n": 26,
+  "median": 9.690411571060796,
+  "greater_male": 6.271951152699118,
+  "faster": 20,
+  "p": 4.725158214569092e-05,
+  "lowest": {
+   "adh.mandhoo": 2.97,
+   "adh.hangnameedhoo": 4.82,
+   "k.thulusdhoo": 5.44
+  },
+  "missing": [
+   "aa.maalhos",
+   "adh.dhigurah",
+   "adh.kunburudhoo",
+   "adh.omadhoo"
+  ]
+ },
+ "litres 2019-2025, at least 12 months": {
+  "n": 27,
+  "median": 9.98156150219678,
+  "greater_male": 7.78661928398674,
+  "faster": 22,
+  "p": 0.00011815875768661499,
+  "lowest": {
+   "v.rakeedhoo": 5.13,
+   "adh.mandhoo": 5.23,
+   "aa.rasdhoo": 6.7
+  },
+  "missing": [
+   "aa.maalhos",
+   "adh.dhigurah",
+   "adh.kunburudhoo"
+  ]
+ }
+}
